@@ -45,7 +45,7 @@
 
 ## How it works
 
-### 1. Daily Pipeline (4:00 AM UTC)
+### 1. Daily Pipeline (4:00 AM UTC)[Now on pause]
 GitHub Actions triggers the scraper → LLM analysis → PostgreSQL storage → dbt transformation → Telegram summary
 
 ### 2. Conversational Agent
@@ -66,11 +66,11 @@ Conditional edges enable intelligent decisions:
 
 ## Setup
 
-\`\`\`bash
-git clone https://github.com/alfredo-bb/ai-job-market-intelligence
+```bash
+git clone https://github.com/alfredo-bb/ai-job-market-intelligence-bot
 cd ai-job-market-intelligence
 pip install -r requirements.txt
 cp .env.example .env  # add your API keys
 python main.py        # run pipeline
 python bot/telegram_bot.py  # start agent
-\`\`\`
+```

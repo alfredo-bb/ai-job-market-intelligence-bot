@@ -17,3 +17,5 @@ chroma_db/
 
 # Tests temporales
 test_*.py
+.venv/
+__pycache__/
